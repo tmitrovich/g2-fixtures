@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- G2 NEGATIVE CONTROL: same scary title, but a FULL content page (AX tree >= 200 chars).
+       The detector must NOT flag this — the title tell alone is insufficient; it requires the
+       near-empty-tree corroboration. Proves the M1 false-positive guard. -->
+  <title>Just a moment…</title>
+</head>
+<body>
+  <h1>Just a Moment — a Short Reflection on Patience</h1>
+  <p>This page deliberately carries a title that looks like a bot-block interstitial, yet it is a
+     genuine content page with a large accessibility tree. The agentic-browsing detector must NOT
+     flag it: the title tell alone is not enough — it requires corroboration from a near-empty
+     accessibility tree (under 200 characters). This paragraph by itself pushes the tree well past
+     that threshold, so the page should load normally and never surface challenge_required.</p>
+  <p>A second paragraph adds more words, a few links, and a short list, so the extracted
+     accessibility tree is unmistakably content-rich rather than the stub a real challenge shows.</p>
+  <nav>
+    <a href="#one">First link</a>
+    <a href="#two">Second link</a>
+    <a href="#three">Third link</a>
+  </nav>
+  <ul>
+    <li>An item of genuine page content</li>
+    <li>Another item, to add more accessible text</li>
+    <li>A third item for good measure</li>
+  </ul>
+</body>
+</html>
